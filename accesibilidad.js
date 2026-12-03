@@ -113,16 +113,27 @@
           if (el.scrollIntoView) el.scrollIntoView({ block: 'nearest' });
         }
       }
+      // «Leer desde aquí»: el párrafo o título que se pulsa es el punto de partida.
+      var start = null;
+      function setStart(el) {
+        if (start) start.classList.remove('desde-aqui');
+        start = el;
+        if (el) el.classList.add('desde-aqui');
+        listen.textContent = playing ? 'Parar' : el ? 'Escuchar desde aquí' : 'Escuchar';
+      }
+      // Cada lectura lleva su número: al saltar a otro párrafo, la anterior ya no sigue.
+      var round = 0;
       function stop(message) {
         playing = false;
+        round++;
         queue = [];
         speech.cancel();
         mark(null);
-        listen.textContent = 'Escuchar';
+        setStart(null);
         if (message) status.textContent = message;
       }
-      function next() {
-        if (!playing) return;
+      function next(mine) {
+        if (!playing || mine !== round) return;
         var item = queue.shift();
         if (!item) return stop();
         mark(item.el);
@@ -130,23 +141,37 @@
         u.lang = 'es-ES';
         var v = voice();
         if (v) u.voice = v;
-        u.onend = next;
+        u.onend = function () { next(mine); };
         u.onerror = function (e) { if (e.error !== 'interrupted' && e.error !== 'canceled') stop(); };
         speech.speak(u);
       }
-      listen.addEventListener('click', function () {
-        if (playing) return stop('Lectura parada');
+      function play(from) {
         var main = document.querySelector('main');
         if (!main) return;
+        var blocks = Array.prototype.filter.call(main.querySelectorAll(BLOCKS), readable);
+        var at = from ? blocks.indexOf(from) : 0;
         queue = [];
-        Array.prototype.forEach.call(main.querySelectorAll(BLOCKS), function (el) {
-          if (!readable(el)) return;
+        blocks.slice(at < 0 ? 0 : at).forEach(function (el) {
           pieces(el.innerText || el.textContent).forEach(function (text) { queue.push({ el: el, text: text }); });
         });
+        round++;
         speech.cancel();
         playing = true;
-        listen.textContent = 'Parar';
-        next();
+        setStart(null);
+        next(round);
+      }
+      listen.addEventListener('click', function () {
+        if (playing) return stop('Lectura parada');
+        play(start);
+      });
+      // Pulsar texto (no un enlace ni un botón): leyendo, salta ahí; si no, lo marca como inicio.
+      document.addEventListener('click', function (event) {
+        var target = event.target;
+        if (!target.closest || target.closest('a, button, input, textarea, select, summary, label')) return;
+        var block = target.closest(BLOCKS);
+        if (!block || !block.closest('main') || !readable(block)) return;
+        if (playing) play(block);
+        else setStart(block === start ? null : block);
       });
       window.addEventListener('pagehide', function () { speech.cancel(); });
     }

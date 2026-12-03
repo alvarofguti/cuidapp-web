@@ -199,3 +199,5 @@ html[data-contraste] .ajustes button[aria-disabled="true"] { opacity: 1; border-
 /* «Escuchar»: lo que se está leyendo, resaltado (no solo por color: también el contorno). */
 .leyendo { background: var(--accent-soft); outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 0.25rem; }
 @media (forced-colors: active) { .leyendo { outline-color: Highlight; } }
+/* «Escuchar desde aquí»: el párrafo elegido como inicio, con contorno discontinuo. */
+.desde-aqui { outline: 3px dashed var(--accent); outline-offset: 2px; border-radius: 0.25rem; }
