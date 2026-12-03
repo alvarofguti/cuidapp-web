@@ -16,11 +16,13 @@
   <meta property="og:title" content="Manual del móvil de la persona cuidada (para imprimir)">
   <meta property="og:description" content="Manual del móvil de la persona cuidada. Para el móvil de la persona a la que cuidáis: el botón para pedir ayuda, sus tomas, su día y el chat, con letra grande.">
   <meta property="og:image" content="https://tutelia.app/icono.png">
-  <link rel="stylesheet" href="../../estilo.css?v=20261127">
+  <link rel="stylesheet" href="../../estilo.css?v=20261203">
   <link rel="stylesheet" href="../imprimir.css">
+  <script src="../../accesibilidad.js?v=20261203"></script>
 
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <a class="marca" href="../../"><img src="../../icono.png" alt="" width="40" height="40"> Tutelia</a>
     <nav aria-label="Principal">
@@ -28,12 +30,12 @@
       <a href="../../#precio">Precio</a>
       <a href="../../guias/">Guías</a>
       <a href="../../articulos/">Consejos</a>
-      <a href="../../manual/">Manual</a>
+      <a href="../../manual/" aria-current="true">Manual</a>
       <a href="../../quienes-somos.html">Quiénes somos</a>
     </nav>
   </header>
 
-  <main class="articulo manual imprimir">
+  <main id="contenido" tabindex="-1" class="articulo manual imprimir">
     <p class="migas no-imprimir"><a href="./">← Volver al manual: Móvil de la persona cuidada</a></p>
     <h1>Manual del móvil de la persona cuidada</h1>
     <p class="entrada">Tutelia en el móvil de la persona a la que cuidáis: una pantalla sencilla, con letra grande, un botón para pedir ayuda y botones para llamar. No hace falta correo ni contraseña. Todo lo de este móvil es del premium (✦), salvo «Llamar al 112» y los botones para llamar.</p>
@@ -154,7 +156,7 @@
 
   <footer class="pie">
     <p><strong>Tutelia</strong> · Cuidar juntos, día a día. Una app de JUNOSoft, S.L.U.</p>
-    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="../../privacidad.html">Política de privacidad</a></p>
+    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="../../privacidad.html">Política de privacidad</a> · <a href="../../accesibilidad.html">Accesibilidad</a></p>
   </footer>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9b7ada28e63435fa62efc7ccad0decb"}'></script>
 </body>

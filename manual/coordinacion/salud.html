@@ -15,7 +15,8 @@
   <meta property="og:title" content="Salud · Coordinación: manual">
   <meta property="og:description" content="Alergias, citas médicas, ingresos y documentos. Coordinación: cómo se usa Tutelia, paso a paso.">
   <meta property="og:image" content="https://tutelia.app/icono.png">
-  <link rel="stylesheet" href="../../estilo.css?v=20261127">
+  <link rel="stylesheet" href="../../estilo.css?v=20261203">
+  <script src="../../accesibilidad.js?v=20261203"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,6 +46,7 @@
   </script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <a class="marca" href="../../"><img src="../../icono.png" alt="" width="40" height="40"> Tutelia</a>
     <nav aria-label="Principal">
@@ -52,12 +54,12 @@
       <a href="../../#precio">Precio</a>
       <a href="../../guias/">Guías</a>
       <a href="../../articulos/">Consejos</a>
-      <a href="../../manual/">Manual</a>
+      <a href="../../manual/" aria-current="true">Manual</a>
       <a href="../../quienes-somos.html">Quiénes somos</a>
     </nav>
   </header>
 
-  <main class="articulo manual">
+  <main id="contenido" tabindex="-1" class="articulo manual">
       <p class="migas"><a href="../../">Inicio</a> › <a href="../">Manual</a> › <a href="./">Coordinación</a> › Salud</p>
       <h1>Salud</h1>
       <p class="entrada">Alergias, citas médicas, ingresos y documentos.</p>
@@ -117,7 +119,7 @@
 
   <footer class="pie">
     <p><strong>Tutelia</strong> · Cuidar juntos, día a día. Una app de JUNOSoft, S.L.U.</p>
-    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="../../privacidad.html">Política de privacidad</a></p>
+    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="../../privacidad.html">Política de privacidad</a> · <a href="../../accesibilidad.html">Accesibilidad</a></p>
   </footer>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9b7ada28e63435fa62efc7ccad0decb"}'></script>
 </body>

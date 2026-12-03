@@ -72,7 +72,7 @@ footer { margin-top: 3rem; font-size: 1rem; }
 .cabecera nav { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
 .cabecera nav a:not(.boton) { font-weight: 600; text-decoration: none; min-height: 3rem; display: inline-flex; align-items: center; }
 /* Paso 62: la sección en la que estás, subrayada (no solo por color). */
-.cabecera nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.3em; }
+.cabecera nav a[aria-current] { text-decoration: underline; text-underline-offset: 0.3em; }
 /* Enlaces de interés (página «Guías», paso 62). */
 .enlaces { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; }
 .enlaces li { margin: 0.6rem 0; line-height: 1.5; }
@@ -112,7 +112,7 @@ h3.grupo:first-of-type { margin-top: 1rem; }
 .pasos { font-size: 1.2rem; }
 .pasos li { margin: 0.75rem 0; }
 details { background: var(--surface); border: 2px solid var(--border-strong); border-radius: 1rem; padding: 1rem 1.25rem; margin: 0.75rem 0; }
-summary { font-weight: 700; cursor: pointer; min-height: 2rem; }
+summary { font-weight: 700; cursor: pointer; min-height: 2.75rem; }
 textarea {
   width: 100%; padding: 0.75rem 1rem; font: inherit; color: var(--text); resize: vertical;
   background: var(--surface); border: 2px solid var(--border-strong); border-radius: 1rem;
@@ -148,3 +148,51 @@ a.tarjeta.enlace:hover { border-color: var(--primary); }
 .captura img { width: 100%; height: auto; border: 1px solid var(--border-strong); border-radius: 1.25rem; }
 .captura figcaption { font-size: 1rem; color: var(--text-muted); margin-top: 0.5rem; }
 .navegacion { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border-strong); }
+
+/* Accesibilidad (paso 66) */
+.saltar { position: absolute; left: 1rem; top: -10rem; z-index: 10; padding: 0.75rem 1.25rem; border-radius: 0.75rem; background: var(--primary); color: var(--on-primary); font-weight: 700; }
+.saltar:focus { top: 1rem; }
+main:focus { outline: none; }
+.solo-lector { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.ajustes { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; width: 100%; justify-content: flex-end; }
+.ajustes button { width: auto; min-height: 2.75rem; min-width: 2.75rem; padding: 0.4rem 0.9rem; font-size: 1rem; background: transparent; color: var(--primary); }
+.ajustes button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); }
+.ajustes button[aria-disabled="true"] { opacity: 0.6; cursor: default; }
+main a { text-underline-offset: 0.2em; }
+
+/* Más contraste: el botón de la barra o el ajuste del sistema. Todo AAA (test/unit/webPages.test.ts). */
+html[data-contraste] {
+  --background: #ffffff; --surface: #ffffff; --text: #000000; --text-muted: #1f2328;
+  --primary: #004d47; --on-primary: #ffffff; --primary-soft: #e3f2f0; --accent: #6b1f4f;
+  --border-strong: #000000; --danger: #8a1208; --success: #0b4a24; --accent-soft: #fbeef5; --surface-muted: #f2f2f2;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-contraste] {
+    --background: #000000; --surface: #0d0f11; --text: #ffffff; --text-muted: #e6e6e6;
+    --primary: #7fe3d8; --on-primary: #000000; --primary-soft: #0d2e2b; --accent: #f5b8dc;
+    --border-strong: #c8c8c8; --danger: #ffb0a8; --success: #9be8b2; --accent-soft: #2a1522; --surface-muted: #1a1d20;
+  }
+}
+@media (prefers-contrast: more) {
+  :root {
+    --background: #ffffff; --surface: #ffffff; --text: #000000; --text-muted: #1f2328;
+    --primary: #004d47; --on-primary: #ffffff; --primary-soft: #e3f2f0; --accent: #6b1f4f;
+    --border-strong: #000000; --danger: #8a1208; --success: #0b4a24; --accent-soft: #fbeef5; --surface-muted: #f2f2f2;
+  }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --background: #000000; --surface: #0d0f11; --text: #ffffff; --text-muted: #e6e6e6;
+    --primary: #7fe3d8; --on-primary: #000000; --primary-soft: #0d2e2b; --accent: #f5b8dc;
+    --border-strong: #c8c8c8; --danger: #ffb0a8; --success: #9be8b2; --accent-soft: #2a1522; --surface-muted: #1a1d20;
+  }
+}
+/* Alto contraste de Windows: colores del sistema; que se vean botones, tarjetas y el foco. */
+@media (forced-colors: active) {
+  .boton, button, .tarjeta, details, .aviso, .saltar { border: 2px solid ButtonText; }
+  :focus-visible { outline-color: Highlight; }
+  .ajustes button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

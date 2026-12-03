@@ -19,7 +19,8 @@
   <meta property="og:description" content="La app para coordinar entre varias personas el cuidado de un ser querido: turnos, medicación, citas, diario y gastos, sin perder el hilo.">
   <meta property="og:image" content="https://tutelia.app/icono.png">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="estilo.css?v=20261127">
+  <link rel="stylesheet" href="estilo.css?v=20261203">
+  <script src="accesibilidad.js?v=20261203"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,6 +62,7 @@
   </script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <a class="marca" href="./"><img src="icono.png" alt="" width="40" height="40"> Tutelia</a>
     <nav aria-label="Principal">
@@ -74,7 +76,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="contenido" tabindex="-1">
     <section class="portada">
       <p class="lema">Cuidar juntos, día a día</p>
       <h1>La app para cuidar entre todos a quien más quieres</h1>
@@ -141,7 +143,7 @@
       <h2 id="seguridad">Segura, accesible y en tu idioma</h2>
       <div class="rejilla">
         <div class="tarjeta"><h3>🔒 Privacidad por diseño</h3><p>Servidores en la Unión Europea. Cada persona ve solo lo suyo y la información médica se abre con la huella (en el ordenador, con la contraseña), dejando registro de quién lo consulta.</p></div>
-        <div class="tarjeta"><h3>♿ Fácil para todos</h3><p>Letra grande y clara, modo de más contraste y texto en negrita, y preparada para el lector de pantalla (TalkBack y VoiceOver) y la línea braille. Hecha para cualquier edad y pensada también para personas con discapacidad visual.</p></div>
+        <div class="tarjeta"><h3>♿ Fácil para todos</h3><p>Letra grande y clara, modo de más contraste y texto en negrita, y preparada para el lector de pantalla (TalkBack y VoiceOver) y la línea braille. Para personas con discapacidad visual: «Escuchar» en cada pantalla, «Escuchar mi día», «¿Qué medicamento es?» con la cámara y «Leer un papel en voz alta». <a href="accesibilidad.html">Accesibilidad de Tutelia</a></p></div>
         <div class="tarjeta"><h3>🌍 En tu idioma</h3><p>En castellano, català, valencià, galego, euskara, English, français, Deutsch, română, português e italiano. Cada persona del círculo elige el suyo, y la app, los avisos y los correos le llegan en ese idioma.</p></div>
       </div>
     </section>
@@ -264,7 +266,7 @@
 
   <footer class="pie">
     <p><strong>Tutelia</strong> · Cuidar juntos, día a día. Una app de JUNOSoft, S.L.U.</p>
-    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="quienes-somos.html">Quiénes somos</a> · <a href="guias/">Guías y enlaces de interés</a> · <a href="articulos/">Consejos para cuidar y para cuidarse</a> · <a href="manual/">Manual de Tutelia</a> · <a href="vacunas/">Calendarios de vacunas</a> · <a href="dependencia/">Ley de Dependencia</a> · <a href="cuidador/">Derechos del cuidador</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="borrar-cuenta.html">Borrar tu cuenta y tus datos</a></p>
+    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="quienes-somos.html">Quiénes somos</a> · <a href="guias/">Guías y enlaces de interés</a> · <a href="articulos/">Consejos para cuidar y para cuidarse</a> · <a href="manual/">Manual de Tutelia</a> · <a href="vacunas/">Calendarios de vacunas</a> · <a href="dependencia/">Ley de Dependencia</a> · <a href="cuidador/">Derechos del cuidador</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="accesibilidad.html">Accesibilidad</a> · <a href="borrar-cuenta.html">Borrar tu cuenta y tus datos</a></p>
   </footer>
   <script src="config.js"></script>
   <script src="buzon.js"></script>

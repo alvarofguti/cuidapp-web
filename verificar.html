@@ -11,9 +11,11 @@
   <link rel="canonical" href="https://tutelia.app/verificar.html">
   <link rel="icon" href="favicon.png">
   <meta name="referrer" content="no-referrer">
-  <link rel="stylesheet" href="estilo.css?v=20261127">
+  <link rel="stylesheet" href="estilo.css?v=20261203">
+  <script src="accesibilidad.js?v=20261203"></script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <a class="marca" href="./"><img src="icono.png" alt="" width="40" height="40"> Tutelia</a>
     <nav aria-label="Principal">
@@ -25,7 +27,7 @@
       <a href="./quienes-somos.html">Quiénes somos</a>
     </nav>
   </header>
-  <main>
+  <main id="contenido" tabindex="-1">
     <h1>Comprobar un registro de cuidados</h1>
     <p>Los registros de cuidados que se hacen con Tutelia llevan un código de 10 caracteres. Escríbelo aquí para ver qué resume el registro original y compararlo con el PDF que tienes.</p>
 
@@ -41,7 +43,7 @@
   </main>
   <footer class="pie">
     <p><strong>Tutelia</strong> · Cuidar juntos, día a día. Una app de JUNOSoft, S.L.U.</p>
-    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="privacidad.html">Política de privacidad</a></p>
+    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="accesibilidad.html">Accesibilidad</a></p>
   </footer>
   <script src="config.js"></script>
   <script src="verificar.js"></script>

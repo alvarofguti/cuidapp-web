@@ -16,11 +16,13 @@
   <meta property="og:title" content="Manual de Tutelia para quien cuida (para imprimir)">
   <meta property="og:description" content="Manual de Tutelia para quien cuida. Para quien participa en los cuidados: turnos, medicación, diario, salud y lo que hay para ti, que cuidas.">
   <meta property="og:image" content="https://tutelia.app/icono.png">
-  <link rel="stylesheet" href="../../estilo.css?v=20261127">
+  <link rel="stylesheet" href="../../estilo.css?v=20261203">
   <link rel="stylesheet" href="../imprimir.css">
+  <script src="../../accesibilidad.js?v=20261203"></script>
 
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <a class="marca" href="../../"><img src="../../icono.png" alt="" width="40" height="40"> Tutelia</a>
     <nav aria-label="Principal">
@@ -28,12 +30,12 @@
       <a href="../../#precio">Precio</a>
       <a href="../../guias/">Guías</a>
       <a href="../../articulos/">Consejos</a>
-      <a href="../../manual/">Manual</a>
+      <a href="../../manual/" aria-current="true">Manual</a>
       <a href="../../quienes-somos.html">Quiénes somos</a>
     </nav>
   </header>
 
-  <main class="articulo manual imprimir">
+  <main id="contenido" tabindex="-1" class="articulo manual imprimir">
     <p class="migas no-imprimir"><a href="./">← Volver al manual: Quien cuida</a></p>
     <h1>Manual de Tutelia para quien cuida</h1>
     <p class="entrada">Para quien participa en los cuidados: turnos, medicación, diario, salud y lo que hay para ti, que cuidas. Lo marcado con ✦ es del premium.</p>
@@ -548,7 +550,7 @@
 
   <footer class="pie">
     <p><strong>Tutelia</strong> · Cuidar juntos, día a día. Una app de JUNOSoft, S.L.U.</p>
-    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="../../privacidad.html">Política de privacidad</a></p>
+    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="../../privacidad.html">Política de privacidad</a> · <a href="../../accesibilidad.html">Accesibilidad</a></p>
   </footer>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9b7ada28e63435fa62efc7ccad0decb"}'></script>
 </body>
