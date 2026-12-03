@@ -160,32 +160,32 @@ main:focus { outline: none; }
 .ajustes button[aria-disabled="true"] { opacity: 0.6; cursor: default; }
 main a { text-underline-offset: 0.2em; }
 
-/* Más contraste: el botón de la barra o el ajuste del sistema. Todo AAA (test/unit/webPages.test.ts). */
+/* Más contraste (el botón de la barra o el ajuste del sistema): fondo negro, texto blanco, enlaces y
+   botones en amarillo, bordes gruesos y foco azul claro. Todo AAA (test/unit/webPages.test.ts).
+   La paleta del sistema (@media) es la misma que la del botón: si cambia una, la otra. */
 html[data-contraste] {
-  --background: #ffffff; --surface: #ffffff; --text: #000000; --text-muted: #1f2328;
-  --primary: #004d47; --on-primary: #ffffff; --primary-soft: #e3f2f0; --accent: #6b1f4f;
-  --border-strong: #000000; --danger: #8a1208; --success: #0b4a24; --accent-soft: #fbeef5; --surface-muted: #f2f2f2;
-}
-@media (prefers-color-scheme: dark) {
-  html[data-contraste] {
-    --background: #000000; --surface: #0d0f11; --text: #ffffff; --text-muted: #e6e6e6;
-    --primary: #7fe3d8; --on-primary: #000000; --primary-soft: #0d2e2b; --accent: #f5b8dc;
-    --border-strong: #c8c8c8; --danger: #ffb0a8; --success: #9be8b2; --accent-soft: #2a1522; --surface-muted: #1a1d20;
-  }
+  --background: #000000; --surface: #000000; --text: #ffffff; --text-muted: #ffffff;
+  --primary: #ffe600; --on-primary: #000000; --primary-soft: #1f1f1f; --accent: #5ce1ff;
+  --border-strong: #ffffff; --danger: #ff9e9e; --success: #7dff9a; --accent-soft: #262626; --surface-muted: #1a1a1a;
 }
 @media (prefers-contrast: more) {
   :root {
-    --background: #ffffff; --surface: #ffffff; --text: #000000; --text-muted: #1f2328;
-    --primary: #004d47; --on-primary: #ffffff; --primary-soft: #e3f2f0; --accent: #6b1f4f;
-    --border-strong: #000000; --danger: #8a1208; --success: #0b4a24; --accent-soft: #fbeef5; --surface-muted: #f2f2f2;
+    --background: #000000; --surface: #000000; --text: #ffffff; --text-muted: #ffffff;
+    --primary: #ffe600; --on-primary: #000000; --primary-soft: #1f1f1f; --accent: #5ce1ff;
+    --border-strong: #ffffff; --danger: #ff9e9e; --success: #7dff9a; --accent-soft: #262626; --surface-muted: #1a1a1a;
   }
 }
-@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
-  :root {
-    --background: #000000; --surface: #0d0f11; --text: #ffffff; --text-muted: #e6e6e6;
-    --primary: #7fe3d8; --on-primary: #000000; --primary-soft: #0d2e2b; --accent: #f5b8dc;
-    --border-strong: #c8c8c8; --danger: #ffb0a8; --success: #9be8b2; --accent-soft: #2a1522; --surface-muted: #1a1d20;
-  }
+html[data-contraste] a, html[data-contraste] .cabecera nav a:not(.boton) { text-decoration: underline; text-underline-offset: 0.2em; }
+html[data-contraste] .tarjeta, html[data-contraste] details, html[data-contraste] .boton, html[data-contraste] button,
+html[data-contraste] input, html[data-contraste] textarea, html[data-contraste] .captura img { border-width: 3px; }
+html[data-contraste] .aviso, html[data-contraste] .articulo .tutelia { border: 3px solid var(--border-strong); }
+html[data-contraste] :focus-visible { outline-width: 4px; }
+html[data-contraste] .cabecera nav a[aria-current] { text-decoration-thickness: 0.25em; font-weight: 800; }
+html[data-contraste] .ajustes button[aria-disabled="true"] { opacity: 1; border-style: dashed; }
+@media (prefers-contrast: more) {
+  a, .cabecera nav a:not(.boton) { text-decoration: underline; text-underline-offset: 0.2em; }
+  .tarjeta, details, .boton, button, input, textarea, .captura img { border-width: 3px; }
+  .aviso, .articulo .tutelia { border: 3px solid var(--border-strong); }
 }
 /* Alto contraste de Windows: colores del sistema; que se vean botones, tarjetas y el foco. */
 @media (forced-colors: active) {
@@ -196,3 +196,6 @@ html[data-contraste] {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+/* «Escuchar»: lo que se está leyendo, resaltado (no solo por color: también el contorno). */
+.leyendo { background: var(--accent-soft); outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 0.25rem; }
+@media (forced-colors: active) { .leyendo { outline-color: Highlight; } }
