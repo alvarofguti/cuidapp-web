@@ -164,6 +164,18 @@
         if (playing) return stop('Lectura parada');
         play(start);
       });
+      // Con el teclado: Alt+Mayús+L lee desde donde está el foco (o para); Escape para.
+      listen.setAttribute('aria-keyshortcuts', 'Alt+Shift+L');
+      listen.title = 'Atajo: Alt+Mayús+L lee desde donde estás';
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && playing) return stop('Lectura parada');
+        if (!(event.altKey && event.shiftKey && !event.ctrlKey && event.code === 'KeyL')) return;
+        event.preventDefault();
+        if (playing) return stop('Lectura parada');
+        var focused = document.activeElement;
+        var block = focused && focused.closest && focused.closest('main') ? focused.closest(BLOCKS) : null;
+        play(block && readable(block) ? block : start);
+      });
       // Pulsar texto (no un enlace ni un botón): leyendo, salta ahí; si no, lo marca como inicio.
       document.addEventListener('click', function (event) {
         var target = event.target;
