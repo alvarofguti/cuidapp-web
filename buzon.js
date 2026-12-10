@@ -4,6 +4,18 @@
   var config = window.CUIDAPP || {};
   var form = document.getElementById('form-buzon');
   if (!form) return;
+
+  // Botones que llevan al buzón con el mensaje empezado («Pedir el enlace de descarga»).
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-buzon]'), function (link) {
+    link.addEventListener('click', function () {
+      var text = form.elements.message;
+      if (!text.value.trim()) text.value = link.getAttribute('data-buzon');
+      setTimeout(function () {
+        text.focus();
+        text.setSelectionRange(text.value.length, text.value.length);
+      }, 0);
+    });
+  });
   var button = form.querySelector('button[type="submit"]');
   var status = document.getElementById('buzon-estado');
   var widget = null;
