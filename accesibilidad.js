@@ -54,7 +54,8 @@
       // aria-disabled y no disabled: un botón desactivado pierde el foco del teclado.
       smaller.setAttribute('aria-disabled', size <= MIN ? 'true' : 'false');
       bigger.setAttribute('aria-disabled', size >= MAX ? 'true' : 'false');
-      high.setAttribute('aria-pressed', contrast ? 'true' : 'false');
+      // El nombre dice lo que hará el botón (sin aria-pressed: el lector diría «Menos contraste, activado»).
+      high.textContent = contrast ? 'Menos contraste' : 'Más contraste';
       if (message) status.textContent = message;
     }
     function setSize(next) {
@@ -71,7 +72,7 @@
       contrast = !contrast;
       write('tutelia.contraste', contrast ? 'mas' : null);
       apply();
-      refresh(contrast ? 'Más contraste activado' : 'Más contraste desactivado');
+      refresh(contrast ? 'Más contraste activado' : 'Contraste normal');
     });
 
     // «Escuchar»: lee el contenido de la página con la voz del navegador (Web Speech API).
