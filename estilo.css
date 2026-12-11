@@ -73,6 +73,10 @@ footer { margin-top: 3rem; font-size: 1rem; }
 .cabecera nav a:not(.boton) { font-weight: 600; text-decoration: none; min-height: 3rem; display: inline-flex; align-items: center; }
 /* Paso 62: la sección en la que estás, subrayada (no solo por color). */
 .cabecera nav a[aria-current] { text-decoration: underline; text-underline-offset: 0.3em; }
+/* Selector de idioma: más discreto que el menú; el idioma en el que estás, en negrita y subrayado. */
+.cabecera nav.idiomas { gap: 0 0.9rem; }
+.cabecera nav.idiomas a:not(.boton) { font-weight: 400; }
+.cabecera nav.idiomas a[aria-current] { font-weight: 700; }
 /* Enlaces de interés (página «Guías», paso 62). */
 .enlaces { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; }
 .enlaces li { margin: 0.6rem 0; line-height: 1.5; }

@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="gl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; frame-src https://challenges.cloudflare.com; connect-src https://okglhpjwyoigdzdhbwpo.supabase.co https://challenges.cloudflare.com https://cloudflareinsights.com">
+  <title>Tutelia · App para coordinar o coidado dunha persoa</title>
+  <meta name="description" content="A app para coordinar entre todos o coidado dunha persoa maior, enferma ou dependente: quendas, medicación, citas, diario e gastos nun mesmo sitio.">
+  <link rel="canonical" href="https://tutelia.app/gl/">
+  <link rel="alternate" hreflang="es" href="https://tutelia.app/">
+  <link rel="alternate" hreflang="ca" href="https://tutelia.app/ca/">
+  <link rel="alternate" hreflang="gl" href="https://tutelia.app/gl/">
+  <link rel="alternate" hreflang="eu" href="https://tutelia.app/eu/">
+  <link rel="alternate" hreflang="x-default" href="https://tutelia.app/">
+  <link rel="icon" href="../favicon.png">
+  <meta name="theme-color" content="#0F6A63">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="gl_ES">
+  <meta property="og:site_name" content="Tutelia">
+  <meta property="og:url" content="https://tutelia.app/gl/">
+  <meta property="og:title" content="Tutelia · Coidar xuntos, día a día">
+  <meta property="og:description" content="A app para coordinar entre varias persoas o coidado dun ser querido: quendas, medicación, citas, diario e gastos, sen perder o fío.">
+  <meta property="og:image" content="https://tutelia.app/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tutelia, coidar xuntos, día a día: quendas, medicación, citas, diario e gastos">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../estilo.css?v=20261211b">
+  <script src="../accesibilidad.js?v=20261211b"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Tutelia",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android, iOS",
+      "inLanguage": "gl",
+      "description": "App para coordinar entre varias persoas o coidado dunha persoa maior, dun familiar enfermo ou dependente ou dos fillos e fillas: quendas de visitas, medicación e tomas, citas médicas, diario de coidados, gastos compartidos, chat e avisos.",
+      "url": "https://tutelia.app/gl/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratis",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium mensual (por círculo)",
+          "price": "4.99",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium anual (por círculo)",
+          "price": "49.99",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium mensual do 2.º e 3.º círculo",
+          "price": "2.99",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium anual do 2.º e 3.º círculo",
+          "price": "29.99",
+          "priceCurrency": "EUR"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "JUNOSoft, S.L.U.",
+        "url": "https://junosoft.es/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Para quen é Tutelia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para calquera grupo de persoas que reparte o coidado de alguén: fillos e fillas que coidan dos seus pais ou dos avós, nais, pais e avós que se organizan cos seus fillos e fillas, amizades que acompañan a un enfermo, e os profesionais que veñen á casa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tutelia é gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si. O básico para organizar o día a día é gratis. O premium custa 4,99 € ao mes ou 49,99 € ao ano por círculo, con 30 días de proba: págao unha persoa e teno todo o círculo. Se pagas máis dun círculo, o segundo e o terceiro sáenche a 2,99 € ao mes ou 29,99 € ao ano."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os meus datos de saúde están seguros?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gárdanse en servidores da Unión Europea, cada persoa só ve o que o seu papel permite e a información médica ábrese coa pegada (no ordenador, co contrasinal). Podes descargar ou borrar os teus datos cando queiras."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fai falta que a persoa coidada use o móbil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Se quere e pode, ten unha pantalla moi sinxela coas súas tomas, un «Como estás hoxe?» e un botón para pedir axuda. Se non, o círculo organízase igual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funciona igual en iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Case todo. Hoxe hai tres diferenzas que preferimos contarche antes de que pagues: se o iPhone está en silencio, os avisos de emerxencia aparecen pero non soan, porque para iso fai falta un permiso especial de Apple que aínda non temos (en Android soan aínda que o móbil estea en silencio); o aviso de posibles caídas só funciona en Android (o Apple Watch ten a súa propia detección de caídas); e os widgets da pantalla de inicio só están en Android (en iPhone, «Pedir axuda» sae ao manter premida a icona de Tutelia)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En que idiomas está Tutelia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Está en castelán, català, valencià, galego, euskara, English, français, Deutsch, română, português e italiano. Cada persoa escolle o seu idioma no Perfil, e a app, os avisos do móbil e os correos chéganlle nese idioma. O que escribe cada persoa non se traduce."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar ao contido</a>
+  <header class="cabecera">
+    <a class="marca" href="./"><img src="../icono.png" alt="" width="40" height="40"> Tutelia</a>
+    <nav aria-label="Principal">
+      <a href="./#funciones">Funcións</a>
+      <a href="./#precio">Prezo</a>
+      <a href="./guias/">Guías</a>
+      <a href="../articulos/" hreflang="es">Consellos</a>
+      <a href="./manual/">Manual</a>
+      <a href="./quienes-somos.html">Quen somos</a>
+      <a class="boton pequeno secundario" href="#acceso">Acceso web</a>
+    </nav>
+    <nav class="idiomas" aria-label="Idioma">
+      <a href="../" lang="es" hreflang="es">Castellano</a>
+      <a href="../ca/" lang="ca" hreflang="ca">Català</a>
+      <a href="../va/" lang="ca-valencia" hreflang="ca-valencia">Valencià</a>
+      <a href="../gl/" lang="gl" hreflang="gl" aria-current="true">Galego</a>
+      <a href="../eu/" lang="eu" hreflang="eu">Euskara</a>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="portada">
+      <p class="lema">Coidar xuntos, día a día</p>
+      <h1>A app para coidar entre todos a quen máis queres</h1>
+      <p class="entrada">Cando o coidado dunha <strong>persoa maior</strong>, dos <strong>avós</strong>, dun <strong>familiar enfermo ou dependente</strong>, de <strong>nenos e nenas</strong> ou dos <strong>nosos fillos e fillas</strong> se reparte entre varias persoas, o día a día énchese de mensaxes, chamadas e dúbidas: quen vai hoxe?, tomou a pastilla?, que dixo o médico?, quen pagou a farmacia? Tutelia ordénao todo nun mesmo sitio.</p>
+      <div class="acciones">
+        <a class="boton" href="#empezar">Quero probala</a>
+        <a class="boton secundario" href="#funciones">Ver que fai</a>
+      </div>
+      <p class="aviso">Tutelia está en probas coas primeiras familias. Moi pronto en Google Play e despois na App Store.</p>
+    </section>
+
+    <section aria-labelledby="problema">
+      <h2 id="problema">Adeus ao caos do grupo de WhatsApp</h2>
+      <div class="rejilla tres">
+        <div class="tarjeta"><p class="icono" aria-hidden="true">📅</p><h3>Quen vai cada día</h3><p>Quendas de visitas e tarefas á vista de todos. Apúntaste cun toque e, se unha quenda queda sen cubrir, a app avisa.</p></div>
+        <div class="tarjeta"><p class="icono" aria-hidden="true">💊</p><h3>A medicación, ao día</h3><p>Horarios, recordatorios e quen deu cada toma. Aviso antes de que se acabe unha caixa ou caduque.</p></div>
+        <div class="tarjeta"><p class="icono" aria-hidden="true">📝</p><h3>Como pasou o día</h3><p>Un diario por horas: comidas, ánimo, visitas, incidencias como caídas ou desorientación. Todos saben como está sen preguntar.</p></div>
+      </div>
+    </section>
+
+    <section id="funciones" aria-labelledby="titulo-funciones">
+      <h2 id="titulo-funciones">Todo o que necesitas para organizar os coidados</h2>
+      <h3 class="grupo">Organizar o coidado</h3>
+      <div class="rejilla">
+        <div class="tarjeta"><h4>👥 Un círculo de coidado</h4><p>Familia, amizades e servizos profesionais, cada un co seu papel. Cada persoa ve só o que lle corresponde.</p></div>
+        <div class="tarjeta"><h4>🏠 Servizos e actividades</h4><p>Axuda no fogar, fisioterapia, centro de día ou colexio: horarios, quen leva e quen recolle.</p></div>
+        <div class="tarjeta"><h4>💶 Gastos compartidos</h4><p>Quen pagou que, como se reparte e quen lle debe a quen, sen discusións.</p></div>
+        <div class="tarjeta"><h4>💬 Chat e fotos</h4><p>Un chat do círculo, mensaxes para a familia que vive lonxe e fotos só para quen escollas.</p></div>
+        <div class="tarjeta"><h4>🔔 Avisos útiles</h4><p>Tomas esquecidas, quendas sen cubrir, citas de mañá, un resumo cada domingo e as túas propias alertas: que, para quen e cando.</p></div>
+        <div class="tarjeta"><h4>🗓️ Dispoñibilidade e ausencias</h4><p>Quen coida apunta cando pode ir e as súas vacacións. Ao repartir as quendas vese quen está libre, e a app avisa a quen pode cubrir un oco.</p></div>
+        <div class="tarjeta"><h4>🤝 Relevo, recados e grazas</h4><p>Notas para quen vén despois, «Pedir que me cubran» unha quenda, a lista da compra e os recados do círculo, e un «Grazas» polo que fai cada persoa.</p></div>
+        <div class="tarjeta"><h4>📱 Na pantalla do móbil</h4><p>Un widget coas túas quendas e as tomas de hoxe sen abrir a app, e outro, «Tutelia SOS», para pedir axuda cun toque (Android).</p></div>
+      </div>
+      <h3 class="grupo">Saúde e seguridade</h3>
+      <div class="rejilla">
+        <div class="tarjeta"><h4>🏥 Saúde e citas médicas</h4><p>Citas con quen acompaña, ingresos, alerxias, documentos, o expediente (enfermidades, operacións e datos clave), constantes con gráfica, unha ficha para urxencias e o informe para levar ao médico.</p></div>
+        <div class="tarjeta"><h4>💉 Vacinas ao día</h4><p>As vacinas postas, apuntadas. E o calendario oficial da túa comunidade autónoma, para nenos e adultos, con aviso antes de cada vacina e a súa cita no calendario. <a href="../vacunas/" hreflang="es">Ver os calendarios de cada comunidade (en castelán)</a>.</p></div>
+        <div class="tarjeta"><h4>📄 Papeis e caducidades</h4><p>DNI, tarxeta sanitaria, seguro ou dependencia, con aviso antes de que caduquen.</p></div>
+        <div class="tarjeta"><h4>🧭 Lei de Dependencia</h4><p>Como se pide na túa comunidade, co seu teléfono e a súa web oficial. E o trámite paso a paso, con aviso se pasan os 3 meses sen resposta. <a href="../dependencia/" hreflang="es">Ver a guía da Lei de Dependencia (en castelán)</a>.</p></div>
+        <div class="tarjeta"><h4>🆘 Botón de axuda</h4><p>A persoa coidada pide axuda desde o seu móbil e o aviso chega a quen pode ir, coa súa localización.</p></div>
+        <div class="tarjeta"><h4>🛟 Atenta ás caídas</h4><p>Se o móbil que leva enriba nota unha posible caída, pregunta «Estás ben?» e, se non contesta en 30 segundos, avisa o círculo (Android).</p></div>
+      </div>
+      <h3 class="grupo">Para quen coida</h3>
+      <div class="rejilla">
+        <div class="tarjeta"><h4>🧡 E ti, como estás?</h4><p>Coidar cansa. Tutelia tamén lle pregunta a quen coida, indícalle recursos de apoio e explícalle os seus dereitos: cotizar sen pagar, permisos do traballo e IRPF. <a href="cuidador/">Ver os dereitos do coidador</a>.</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="para-quien">
+      <h2 id="para-quien">Pensada para calquera forma de coidar</h2>
+      <ul class="lista-check">
+        <li>Irmáns e irmás que se reparten as quendas para <strong>coidar dos seus pais maiores</strong>.</li>
+        <li>Netos e netas que axudan a <strong>coidar dos avós</strong>.</li>
+        <li>Nais, pais e avós que se organizan cos <strong>seus fillos e fillas</strong>: quen os recolle, o pediatra, as vacinas, as extraescolares e os gastos, tamén entre <strong>pais separados</strong> ou con necesidades especiais.</li>
+        <li>Quen acompaña a un <strong>familiar enfermo</strong>, en tratamento ou en recuperación.</li>
+        <li>Persoas <strong>dependentes</strong> ou con discapacidade e quen as apoia.</li>
+        <li>Círculos de <strong>amizades ou familias «escollidas»</strong>: veciños e amigos que se axudan a coidar de alguén.</li>
+        <li>Coidadoras e coidadores profesionais que se coordinan coa familia.</li>
+        <li>Quen <strong>vive só e se coida pola súa conta</strong> («Coídome eu»): a súa medicación, as súas citas e un «Estás ben hoxe?» que avisa as súas persoas de confianza se non contesta.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="seguridad">
+      <h2 id="seguridad">Segura, accesible e no teu idioma</h2>
+      <div class="rejilla">
+        <div class="tarjeta"><h3>🔒 Privacidade desde o deseño</h3><p>Servidores na Unión Europea. Cada persoa ve só o seu e a información médica ábrese coa pegada (no ordenador, co contrasinal), e queda rexistro de quen a consulta.</p></div>
+        <div class="tarjeta"><h3>♿ Doada para todos</h3><p>Letra grande e clara, modo de máis contraste e texto en negra, e preparada para o lector de pantalla (TalkBack e VoiceOver) e a liña braille. Para persoas con discapacidade visual: «Escoitar» en cada pantalla, «Escoitar o meu día», «Que medicamento é?» coa cámara e «Ler un papel en voz alta». <a href="../accesibilidad.html" hreflang="es">Accesibilidade de Tutelia (en castelán)</a></p></div>
+        <div class="tarjeta"><h3>🌍 No teu idioma</h3><p>En castelán, català, valencià, galego, euskara, English, français, Deutsch, română, português e italiano. Cada persoa do círculo escolle o seu, e a app, os avisos e os correos chéganlle nese idioma.</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-voz">
+      <h2 id="titulo-voz">Para quen non ve ben</h2>
+      <p>Funcións gratis que se usan sen conexión e coa voz do propio móbil:</p>
+      <div class="rejilla">
+        <div class="tarjeta"><h3>💊 Que medicamento teño na man?</h3><p>Enfocas a caixa coa cámara e a app diche en voz alta cal é e se che toca tomalo. A foto bórrase no momento.</p></div>
+        <div class="tarjeta"><h3>📄 Ler un papel en voz alta</h3><p>Unha carta, unha receita ou un informe: sácaslle unha foto e a app lecho.</p></div>
+        <div class="tarjeta"><h3>🔊 Escoitar o meu día</h3><p>Un botón que che conta o que toca hoxe: tomas, alertas e citas. Tamén se escoitan o prospecto, as mensaxes e a axuda.</p></div>
+      </div>
+    </section>
+
+    <section id="precio" aria-labelledby="titulo-precio">
+      <h2 id="titulo-precio">Gratis para empezar. Premium para coidar sen preocupacións</h2>
+      <div class="rejilla dos">
+        <div class="tarjeta plan">
+          <h3>Gratis</h3>
+          <p class="precio">0 €</p>
+          <ul class="lista-check">
+            <li>Círculo, persoas e permisos</li>
+            <li>Quendas e calendario</li>
+            <li>Medicación, tomas e recordatorios</li>
+            <li>Citas médicas con quen acompaña e recordatorios</li>
+            <li>Vacinas postas e as súas citas</li>
+            <li>Guía da Lei de Dependencia da túa comunidade autónoma</li>
+            <li>Diario de coidados</li>
+            <li>Alerxias, contactos útiles, avisos e alertas</li>
+            <li>Lectura en voz alta</li>
+            <li>«Coídome eu» para quen vive só</li>
+          </ul>
+        </div>
+        <div class="tarjeta plan destacado">
+          <h3>✦ Premium</h3>
+          <p class="precio">4,99 € <span>ao mes</span></p>
+          <p class="muted">ou 49,99 € ao ano (pagas 10 meses) · <strong>por círculo</strong>: paga unha persoa e teno todo o círculo · 30 días de proba gratis</p>
+          <p><strong>Coidas de varias persoas?</strong> O segundo e o terceiro círculo que pagues sáenche a 2,99 € ao mes ou 29,99 € ao ano. Por exemplo, o da túa nai e un para cada fillo.</p>
+          <ul class="lista-check">
+            <li>Todo o gratis e, ademais:</li>
+            <li>Saúde: o que dixo o médico, ingresos, documentos e informe médico</li>
+            <li>Expediente médico, constantes con gráfica e ficha para urxencias</li>
+            <li>Calendario de vacinas da túa comunidade autónoma, con aviso antes de cada unha</li>
+            <li>Seguimento do trámite da dependencia, con aviso se pasan os 3 meses</li>
+            <li>Gastos compartidos</li>
+            <li>Chat, fotos e novidades</li>
+            <li>Botón de axuda e móbil da persoa coidada</li>
+            <li>Aviso de posibles caídas (Android)</li>
+            <li>Alertas que se repiten e insisten ata que alguén as marca</li>
+            <li>Resumo do prospecto, papeis, resumo semanal…</li>
+            <li>Acceso desde o ordenador (en probas)</li>
+          </ul>
+          <p class="muted"><strong>En iPhone, polo de agora:</strong> sen aviso de posibles caídas nin widgets, e co iPhone en silencio os avisos de emerxencia aparecen pero non soan. <a href="#iphone">Contámoscho aquí</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="empezar" aria-labelledby="titulo-empezar">
+      <h2 id="titulo-empezar">Empezar é moi doado</h2>
+      <div class="rejilla dos">
+        <div class="tarjeta">
+          <h3>No móbil</h3>
+          <ol class="pasos">
+            <li><strong>Pídenos a ligazón, descarga Tutelia</strong> e crea a túa conta.</li>
+            <li><strong>Crea o círculo</strong> da persoa que coidades.</li>
+            <li><strong>Convida</strong> a quen participa cun código. Listo!</li>
+          </ol>
+          <p class="muted">Tutelia está en fase de probas e aínda non está en Google Play nin na App Store. Escríbenos no buzón dicindo se tes Android ou iPhone e o correo da túa conta de Google ou de Apple, e enviámosche a ligazón para descargala.</p>
+          <ul class="muted">
+            <li><strong>Cada persoa que queiras meter no círculo</strong> tamén ten que escribirnos para recibir a súa ligazón: sen ela non pode instalar a app.</li>
+            <li><strong>Se te fas premium durante as probas, o pagamento é simulado</strong>: non se cobra nada.</li>
+            <li><strong>Non metas datos reais</strong> mentres dure a fase de probas, sobre todo de saúde: usa nomes e datos inventados.</li>
+          </ul>
+          <p><a class="boton" href="#buzon" data-buzon="Quero probar Tutelia.&#10;O meu móbil é (Android ou iPhone): &#10;O correo da miña conta de Google ou de Apple: ">Pedir a ligazón de descarga</a></p>
+        </div>
+        <div class="tarjeta" id="acceso">
+          <h3>No ordenador</h3>
+          <p>Os círculos premium tamén se usan desde o ordenador coa mesma conta: o calendario, a medicación, o diario, a saúde, os gastos e o chat vense e xestiónanse mellor en pantalla grande.</p>
+          <p class="muted">Está en fase de probas, coma a app.</p>
+          <p><a class="boton" href="https://app.tutelia.app/">Entrar en Tutelia web</a></p>
+        </div>
+      </div>
+      <p class="aviso">Estamos en probas coas primeiras familias. Se queres probala antes ca ninguén, escríbenos a <a href="mailto:hola@tutelia.app">hola@tutelia.app</a>.</p>
+    </section>
+
+    <section aria-labelledby="titulo-guias">
+      <h2 id="titulo-guias">Guías prácticas</h2>
+      <p>Gratis e sen necesidade de usar a app, coas súas fontes oficiais.</p>
+      <div class="rejilla">
+        <a class="tarjeta enlace" href="../vacunas/" hreflang="es"><h3>Calendarios de vacinas 2026</h3><p class="muted">Que vacinas se poñen e a que idade en cada comunidade autónoma (en castelán)</p></a>
+        <a class="tarjeta enlace" href="../dependencia/" hreflang="es"><h3>Lei de Dependencia</h3><p class="muted">Que é, os graos e como se pide na túa comunidade (en castelán)</p></a>
+        <a class="tarjeta enlace" href="cuidador/"><h3>Dereitos do coidador</h3><p class="muted">Axudas, cotizar á Seguridade Social, permisos e IRPF.</p></a>
+        <a class="tarjeta enlace" href="aprender/"><h3>Aprender a coidar</h3><p class="muted">Fichas básicas: mobilizar, chagas, atragoamento, caídas…</p></a>
+        <a class="tarjeta enlace" href="../articulos/turnos-cuidar-familiar.html" hreflang="es"><h3>Como organizar as quendas entre varias persoas</h3><p class="muted">Repartir sen que ninguén cargue con todo (en castelán)</p></a>
+        <a class="tarjeta enlace" href="../articulos/cuidar-sin-quemarse.html" hreflang="es"><h3>Síndrome do coidador queimado</h3><p class="muted">Sinais de que necesitas un respiro (en castelán)</p></a>
+      </div>
+      <p><a href="guias/">Ver todas as guías, os consellos e as ligazóns de interese</a></p>
+    </section>
+
+    <section id="buzon" aria-labelledby="titulo-buzon">
+      <h2 id="titulo-buzon">Que esperarías atopar nunha app de coidados?</h2>
+      <p>Estamos construíndo Tutelia coas persoas que coidan. Cóntanos que che axudaría no teu día a día, que botas en falta ou que che sobra. Lémolo todo.</p>
+      <form id="form-buzon" class="tarjeta" novalidate>
+        <label for="buzon-mensaje">A túa mensaxe</label>
+        <textarea id="buzon-mensaje" name="message" rows="6" maxlength="2000" required></textarea>
+        <label for="buzon-correo">O teu correo <span class="muted">(opcional, se queres que che contestemos)</span></label>
+        <input id="buzon-correo" name="email" type="email" autocomplete="email" maxlength="254">
+        <div class="trampa" aria-hidden="true">
+          <label for="buzon-web">Non enchas este campo</label>
+          <input id="buzon-web" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div id="buzon-robot" class="robot"></div>
+        <button type="submit">Enviar</button>
+        <p class="muted pequeno">Por favor, non inclúas datos de saúde nin doutras persoas. Só usamos a túa mensaxe e o teu correo para lela e contestarche. Máis información na <a href="../privacidad.html#buzon" hreflang="es">política de privacidade (en castelán)</a>.</p>
+        <div id="buzon-estado" role="alert" hidden></div>
+      </form>
+    </section>
+
+    <section aria-labelledby="preguntas">
+      <h2 id="preguntas">Preguntas frecuentes</h2>
+      <details><summary>Para quen é Tutelia?</summary><p>Para calquera grupo de persoas que reparte o coidado de alguén: fillos e fillas que coidan dos seus pais ou dos avós, nais, pais e avós que se organizan cos seus fillos e fillas, amizades que acompañan a un enfermo, e os profesionais que veñen á casa.</p></details>
+      <details><summary>Tutelia é gratis?</summary><p>Si. O básico para organizar o día a día é gratis. O premium custa 4,99 € ao mes ou 49,99 € ao ano por círculo, con 30 días de proba: págao unha persoa e teno todo o círculo. Se pagas máis dun círculo, o segundo e o terceiro sáenche a 2,99 € ao mes ou 29,99 € ao ano.</p></details>
+      <details><summary>Os meus datos de saúde están seguros?</summary><p>Gárdanse en servidores da Unión Europea, cada persoa só ve o que o seu papel permite e a información médica ábrese coa pegada (no ordenador, co contrasinal). Podes descargar ou borrar os teus datos cando queiras.</p></details>
+      <details><summary>Fai falta que a persoa coidada use o móbil?</summary><p>Non. Se quere e pode, ten unha pantalla moi sinxela coas súas tomas, un «Como estás hoxe?» e un botón para pedir axuda. Se non, o círculo organízase igual.</p></details>
+      <details id="iphone"><summary>Funciona igual en iPhone?</summary><p>Case todo. Hoxe hai tres diferenzas que preferimos contarche antes de que pagues: se o iPhone está en silencio, os avisos de emerxencia aparecen pero non soan, porque para iso fai falta un permiso especial de Apple que aínda non temos (en Android soan aínda que o móbil estea en silencio); o aviso de posibles caídas só funciona en Android (o Apple Watch ten a súa propia detección de caídas); e os widgets da pantalla de inicio só están en Android (en iPhone, «Pedir axuda» sae ao manter premida a icona de Tutelia).</p></details>
+      <details><summary>En que idiomas está Tutelia?</summary><p>Está en castelán, català, valencià, galego, euskara, English, français, Deutsch, română, português e italiano. Cada persoa escolle o seu idioma no Perfil, e a app, os avisos do móbil e os correos chéganlle nese idioma. O que escribe cada persoa non se traduce.</p></details>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Tutelia</strong> · Coidar xuntos, día a día. Unha app de <a href="https://junosoft.es/">JUNOSoft, S.L.U.</a></p>
+    <p><a href="mailto:hola@tutelia.app">hola@tutelia.app</a> · <a href="quienes-somos.html">Quen somos</a> · <a href="guias/">Guías e ligazóns de interese</a> · <a href="../articulos/" hreflang="es">Consellos para coidar e para coidarse (en castelán)</a> · <a href="manual/">Manual de Tutelia</a> · <a href="../vacunas/" hreflang="es">Calendarios de vacinas (en castelán)</a> · <a href="../dependencia/" hreflang="es">Lei de Dependencia (en castelán)</a> · <a href="cuidador/">Dereitos do coidador</a> · <a href="../borrar-cuenta.html" hreflang="es">Borrar a túa conta e os teus datos (en castelán)</a> · <a href="../privacidad.html" hreflang="es">Política de privacidade (en castelán)</a> · <a href="../accesibilidad.html" hreflang="es">Accesibilidade (en castelán)</a></p>
+    <p class="pequeno">Tradución pendente de revisión. Se ves algún erro, <a href="mailto:hola@tutelia.app">avísanos</a>.</p>
+  </footer>
+  <script src="../config.js"></script>
+  <script src="../buzon.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9b7ada28e63435fa62efc7ccad0decb"}'></script>
+</body>
+</html>

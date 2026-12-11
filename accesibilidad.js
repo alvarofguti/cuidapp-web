@@ -6,6 +6,33 @@
   var root = document.documentElement;
   var MIN = 100, MAX = 200, STEP = 25;
 
+  // Textos de la barra en el idioma de la página (<html lang>): es, ca, ca-valencia, gl, eu.
+  var TEXTS = {
+    es: { bar: 'Accesibilidad', smaller: 'Letra más pequeña', bigger: 'Letra más grande', more: 'Más contraste',
+      less: 'Menos contraste', moreOn: 'Más contraste activado', normal: 'Contraste normal', size: 'Letra al %s %',
+      listen: 'Escuchar', fromHere: 'Escuchar desde aquí', stop: 'Parar', stopped: 'Lectura parada',
+      shortcut: 'Atajo: Alt+Mayús+L lee desde donde estás', speech: 'es-ES' },
+    ca: { bar: 'Accessibilitat', smaller: 'Lletra més petita', bigger: 'Lletra més gran', more: 'Més contrast',
+      less: 'Menys contrast', moreOn: 'Més contrast activat', normal: 'Contrast normal', size: 'Lletra al %s %',
+      listen: 'Escolta', fromHere: "Escolta des d'aquí", stop: 'Para', stopped: 'Lectura aturada',
+      shortcut: "Drecera: Alt+Maj+L llegeix des d'on ets", speech: 'ca-ES' },
+    va: { bar: 'Accessibilitat', smaller: 'Lletra més menuda', bigger: 'Lletra més gran', more: 'Més contrast',
+      less: 'Menys contrast', moreOn: 'Més contrast activat', normal: 'Contrast normal', size: 'Lletra al %s %',
+      listen: 'Escolta', fromHere: "Escolta des d'ací", stop: 'Para', stopped: 'Lectura parada',
+      shortcut: "Drecera: Alt+Maj+L llig des d'on estàs", speech: 'ca-ES' },
+    gl: { bar: 'Accesibilidade', smaller: 'Letra máis pequena', bigger: 'Letra máis grande', more: 'Máis contraste',
+      less: 'Menos contraste', moreOn: 'Máis contraste activado', normal: 'Contraste normal', size: 'Letra ao %s %',
+      listen: 'Escoitar', fromHere: 'Escoitar desde aquí', stop: 'Parar', stopped: 'Lectura parada',
+      shortcut: 'Atallo: Alt+Maiús+L le desde onde estás', speech: 'gl-ES' },
+    eu: { bar: 'Irisgarritasuna', smaller: 'Letra txikiagoa', bigger: 'Letra handiagoa', more: 'Kontraste handiagoa',
+      less: 'Kontraste txikiagoa', moreOn: 'Kontraste handiagoa aktibatuta', normal: 'Kontraste arrunta', size: 'Letra: % %s',
+      listen: 'Entzun', fromHere: 'Entzun hemendik', stop: 'Gelditu', stopped: 'Irakurketa geldituta',
+      shortcut: 'Lasterbidea: Alt+Maius+L zauden lekutik irakurtzen du', speech: 'eu-ES' },
+  };
+  var lang = (root.lang || 'es').toLowerCase();
+  var T = TEXTS[lang === 'ca-valencia' ? 'va' : lang.split('-')[0]] || TEXTS.es;
+  function sizeText(n) { return T.size.replace('%s', n); }
+
   function read(key) {
     try { return localStorage.getItem(key); } catch (e) { return null; }
   }
@@ -32,7 +59,7 @@
     var bar = document.createElement('div');
     bar.className = 'ajustes';
     bar.setAttribute('role', 'group');
-    bar.setAttribute('aria-label', 'Accesibilidad');
+    bar.setAttribute('aria-label', T.bar);
 
     var status = document.createElement('p');
     status.className = 'solo-lector';
@@ -46,25 +73,25 @@
       bar.appendChild(b);
       return b;
     }
-    var smaller = button('A−', 'Letra más pequeña');
-    var bigger = button('A+', 'Letra más grande');
-    var high = button('Más contraste');
+    var smaller = button('A−', T.smaller);
+    var bigger = button('A+', T.bigger);
+    var high = button(T.more);
 
     function refresh(message) {
       // aria-disabled y no disabled: un botón desactivado pierde el foco del teclado.
       smaller.setAttribute('aria-disabled', size <= MIN ? 'true' : 'false');
       bigger.setAttribute('aria-disabled', size >= MAX ? 'true' : 'false');
       // El nombre dice lo que hará el botón (sin aria-pressed: el lector diría «Menos contraste, activado»).
-      high.textContent = contrast ? 'Menos contraste' : 'Más contraste';
+      high.textContent = contrast ? T.less : T.more;
       if (message) status.textContent = message;
     }
     function setSize(next) {
       next = Math.min(MAX, Math.max(MIN, next));
-      if (next === size) return refresh('Letra al ' + size + ' %');
+      if (next === size) return refresh(sizeText(size));
       size = next;
       write('tutelia.letra', size === MIN ? null : String(size));
       apply();
-      refresh('Letra al ' + size + ' %');
+      refresh(sizeText(size));
     }
     smaller.addEventListener('click', function () { setSize(size - STEP); });
     bigger.addEventListener('click', function () { setSize(size + STEP); });
@@ -72,14 +99,14 @@
       contrast = !contrast;
       write('tutelia.contraste', contrast ? 'mas' : null);
       apply();
-      refresh(contrast ? 'Más contraste activado' : 'Contraste normal');
+      refresh(contrast ? T.moreOn : T.normal);
     });
 
     // «Escuchar»: lee el contenido de la página con la voz del navegador (Web Speech API).
     // No sale nada del equipo. Si el navegador no tiene voz, no hay botón.
     if ('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window) {
       var speech = window.speechSynthesis;
-      var listen = button('Escuchar');
+      var listen = button(T.listen);
       var queue = [], reading = null, playing = false;
 
       var BLOCKS = 'h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,caption,th,td,blockquote';
@@ -102,8 +129,9 @@
       }
       function voice() {
         var voices = speech.getVoices();
-        for (var i = 0; i < voices.length; i++) if (/^es[-_]ES/i.test(voices[i].lang)) return voices[i];
-        for (i = 0; i < voices.length; i++) if (/^es/i.test(voices[i].lang)) return voices[i];
+        var full = T.speech.toLowerCase().replace('_', '-'), base = full.split('-')[0];
+        for (var i = 0; i < voices.length; i++) if (voices[i].lang.toLowerCase().replace('_', '-') === full) return voices[i];
+        for (i = 0; i < voices.length; i++) if (voices[i].lang.toLowerCase().indexOf(base) === 0) return voices[i];
         return null;
       }
       function mark(el) {
@@ -120,7 +148,7 @@
         if (start) start.classList.remove('desde-aqui');
         start = el;
         if (el) el.classList.add('desde-aqui');
-        listen.textContent = playing ? 'Parar' : el ? 'Escuchar desde aquí' : 'Escuchar';
+        listen.textContent = playing ? T.stop : el ? T.fromHere : T.listen;
       }
       // Cada lectura lleva su número: al saltar a otro párrafo, la anterior ya no sigue.
       var round = 0;
@@ -139,7 +167,7 @@
         if (!item) return stop();
         mark(item.el);
         var u = new SpeechSynthesisUtterance(item.text);
-        u.lang = 'es-ES';
+        u.lang = T.speech;
         var v = voice();
         if (v) u.voice = v;
         u.onend = function () { next(mine); };
@@ -162,17 +190,17 @@
         next(round);
       }
       listen.addEventListener('click', function () {
-        if (playing) return stop('Lectura parada');
+        if (playing) return stop(T.stopped);
         play(start);
       });
       // Con el teclado: Alt+Mayús+L lee desde donde está el foco (o para); Escape para.
       listen.setAttribute('aria-keyshortcuts', 'Alt+Shift+L');
-      listen.title = 'Atajo: Alt+Mayús+L lee desde donde estás';
+      listen.title = T.shortcut;
       document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && playing) return stop('Lectura parada');
+        if (event.key === 'Escape' && playing) return stop(T.stopped);
         if (!(event.altKey && event.shiftKey && !event.ctrlKey && event.code === 'KeyL')) return;
         event.preventDefault();
-        if (playing) return stop('Lectura parada');
+        if (playing) return stop(T.stopped);
         var focused = document.activeElement;
         var block = focused && focused.closest && focused.closest('main') ? focused.closest(BLOCKS) : null;
         play(block && readable(block) ? block : start);
