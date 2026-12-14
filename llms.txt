@@ -1,0 +1,66 @@
+# Tutelia
+
+> Tutelia es una app (Android, iPhone y web) para coordinar entre varias personas el cuidado de alguien: una persona mayor, un familiar enfermo o con discapacidad, o los propios hijos. Reúne turnos, medicación, citas médicas, vacunas, diario de cuidados, gastos compartidos y avisos de emergencia en un mismo sitio, con permisos para cada persona. La hace JUNOSoft, S.L.U. (España). Está en fase de pruebas, antes del lanzamiento comercial.
+
+Datos clave:
+
+- Plan gratuito (círculo y permisos, turnos, medicación con recordatorios, citas, vacunas puestas, diario, alergias, contactos, alertas, guía de la dependencia de cada comunidad, «Me cuido yo» para quien vive solo).
+- Premium por círculo de cuidado: 4,99 € al mes o 49,99 € al año, con 30 días de prueba gratis; el segundo y el tercer círculo, 2,99 € al mes o 29,99 € al año. Paga una persona y lo tiene todo el círculo.
+- Accesible (letra grande, lector de pantalla, alto contraste) y en 11 idiomas: castellano, catalán, valenciano, gallego, euskera, inglés, francés, alemán, italiano, portugués y rumano.
+- Base de datos en la Unión Europea. No sustituye al médico ni al 112.
+- Las guías de la web son gratuitas y citan su fuente oficial; son información orientativa, no consejo médico ni legal.
+
+## La app
+
+- [La app para cuidar entre todos a quien más quieres](https://tutelia.app/): La app para coordinar entre todos el cuidado de una persona mayor, enferma o dependiente: turnos, medicación, citas, diario y gastos en un mismo sitio.
+- [Manual de Tutelia](https://tutelia.app/manual/): Manual de Tutelia: círculos de cuidado, calendario y turnos, medicación, salud, diario, alertas, gastos, chat, emergencias y más, explicado paso a paso.
+- [De dónde venimos y adónde vamos](https://tutelia.app/quienes-somos.html): Tutelia nació en casa, al cuidar de una madre. Por qué hicimos la app, para quién es y cómo una parte de lo que ganemos irá a ONG que acompañan a quienes cuidan.
+
+## Guías prácticas
+
+- [Guías para cuidar](https://tutelia.app/guias/): Guías prácticas y gratuitas para quien cuida: calendarios de vacunas por comunidad, Ley de Dependencia, derechos del cuidador, fichas para aprender a cuidar, consejos y enlaces de interés.
+- [Calendarios de vacunación 2026 por comunidad autónoma](https://tutelia.app/vacunas/): Los calendarios de vacunación de 2026 de las 17 comunidades autónomas, Ceuta y Melilla, y el común de España: qué vacunas se ponen y a qué edad, con su fuente oficial.
+- [Ley de Dependencia 2026: qué es, grados y cómo pedirla](https://tutelia.app/dependencia/): Guía de la Ley de Dependencia tras la reforma de 2026: quién puede pedirla, los grados, los pasos (solicitud, valoración, grado y PIA), el plazo de 3 meses, las ayudas y dónde se pide en cada comunidad.
+- [Tus derechos si cuidas a un familiar](https://tutelia.app/cuidador/): Qué derechos tienes como cuidador informal si cuidas a un familiar: ayuda por cuidar en casa, cotizar gratis a la Seguridad Social, permisos del trabajo, prestación por hijos con cáncer e IRPF.
+- [Aprender a cuidar](https://tutelia.app/aprender/): Fichas cortas de guías oficiales para cuidar en casa: movilizar sin hacerte daño, prevenir llagas, atragantamiento, caídas, higiene en la cama y dar la medicación.
+
+## Consejos para cuidar y para cuidarse
+
+- [Consejos para cuidar y para cuidarse](https://tutelia.app/articulos/): Guías prácticas para quien cuida de una persona mayor, un familiar enfermo o dependiente o de los hijos e hijas: alzhéimer, párkinson, ELA, ictus, cáncer, hipertensión, insuficiencia cardiaca, EPOC, osteoporosis, diabetes y depresión, la psicología, la culpa y el duelo de quien cuida, turnos, medicación y cuidar sin quemarse.
+- [Cuidador no profesional en 2026: requisitos, qué se puede combinar, cotización y paro](https://tutelia.app/articulos/cuidador-no-profesional.html): Quién puede ser cuidador no profesional de la dependencia, qué ayudas se pueden combinar, cómo cotizar gratis a la Seguridad Social, si hay derecho a paro y la reducción de jornada.
+- [Cuidar a distancia: cómo ayudar cuando vives lejos](https://tutelia.app/articulos/cuidar-a-distancia.html): Ideas para cuidar a un familiar mayor o dependiente cuando vives en otra ciudad: qué tareas se pueden hacer desde lejos, montar una red cerca, la teleasistencia, visitas que sirvan de respiro y estar al día sin agobiar.
+- [Cuidar a una persona con alzhéimer: guía práctica para quien cuida](https://tutelia.app/articulos/cuidar-alzheimer.html): Cómo cuidar a una persona con alzhéimer en casa: qué cambia en cada fase, cómo comunicarse, rutinas, seguridad, trámites que conviene hacer pronto, cuidar de ti y asociaciones de apoyo.
+- [Acompañar a un familiar con cáncer: cómo organizarse durante el tratamiento](https://tutelia.app/articulos/cuidar-cancer.html): Cómo acompañar y cuidar a un familiar con cáncer: las consultas, el tratamiento en el día a día, cuándo llamar al equipo, hablar de la enfermedad, el trabajo y el apoyo psicológico gratuito para familias.
+- [Cómo ayudar a un familiar con depresión sin hundirte tú](https://tutelia.app/articulos/cuidar-depresion.html): Cómo acompañar a un familiar con depresión, también a una persona mayor: señales, qué decir y qué evitar, ayudar con el tratamiento, cuándo pedir ayuda urgente (024) y cómo cuidarte mientras.
+- [Cuidar a una persona mayor con diabetes: día a día, bajadas de azúcar y pies](https://tutelia.app/articulos/cuidar-diabetes.html): Guía para quien cuida a una persona mayor con diabetes: medir y apuntar la glucosa, comidas regulares, la medicación, reconocer una bajada de azúcar (hipoglucemia), cuidar los pies y las revisiones.
+- [Cuidar a una persona con ELA: organizarse, comunicarse y conocer la Ley ELA](https://tutelia.app/articulos/cuidar-ela.html): Guía para quien cuida a una persona con ELA (esclerosis lateral amiotrófica): cómo cambian los cuidados, comunicación, adaptar la casa, decisiones con el equipo sanitario, lo que reconoce la Ley 3/2024 y dónde pedir apoyo.
+- [Cuidar a una persona con EPOC: inhaladores, oxígeno y crisis](https://tutelia.app/articulos/cuidar-epoc.html): Guía para quien cuida a una persona con EPOC: usar bien los inhaladores, el oxígeno en casa con seguridad, reconocer una crisis (reagudización), moverse, las vacunas y dónde encontrar apoyo.
+- [Hipertensión en personas mayores: cómo ayudar a controlarla en casa](https://tutelia.app/articulos/cuidar-hipertension.html): Cómo ayudar a una persona mayor con hipertensión: tomar la tensión en casa bien, apuntar los resultados, la medicación de todos los días, hábitos y las señales de alarma ante las que llamar al 112.
+- [Después de un ictus: cómo cuidar en casa y prevenir otro](https://tutelia.app/articulos/cuidar-ictus.html): Qué hacer cuando un familiar vuelve a casa después de un ictus: rehabilitación, comunicación si le cuesta hablar, tragar, moverse con seguridad, el ánimo, prevenir otro ictus y reconocer los síntomas para llamar al 112.
+- [Insuficiencia cardiaca: qué vigilar cada día si cuidas a alguien](https://tutelia.app/articulos/cuidar-insuficiencia-cardiaca.html): Si cuidas a una persona con insuficiencia cardiaca: pesarla cada día, vigilar la hinchazón y el ahogo, los líquidos y la sal según su equipo, la medicación y cuándo consultar o llamar al 112.
+- [Cuidar sin perder la relación: cuando cambian los papeles](https://tutelia.app/articulos/cuidar-la-relacion.html): Cuando un hijo o una hija cuida a su padre o a su madre, o una pareja cuida a la otra, la relación cambia. Cómo hablar, respetar la autonomía, convivir con el rechazo a la ayuda y repartir con el resto de la familia.
+- [Osteoporosis: cómo evitar caídas y fracturas en una persona mayor](https://tutelia.app/articulos/cuidar-osteoporosis.html): Si cuidas a una persona con osteoporosis: por qué las caídas son el gran riesgo, cómo adaptar la casa, moverse con seguridad, la medicación y la recuperación tras una fractura de cadera.
+- [Cuidar a una persona con párkinson: la medicación a su hora, caídas y día a día](https://tutelia.app/articulos/cuidar-parkinson.html): Guía para quien cuida a una persona con párkinson: por qué la medicación tiene que ir a su hora exacta, cómo prevenir caídas, los síntomas que no se ven, comer y tragar, y dónde encontrar apoyo.
+- [Síndrome del cuidador quemado: señales de que necesitas un respiro](https://tutelia.app/articulos/cuidar-sin-quemarse.html): Síndrome del cuidador quemado: cuidar de un familiar mayor, enfermo o dependiente cansa. Señales de sobrecarga de la persona cuidadora, ideas para repartir y descansar, y dónde pedir ayuda.
+- [La culpa de quien cuida: por qué aparece y cómo aliviarla](https://tutelia.app/articulos/culpa-del-cuidador.html): La culpa es una de las emociones más frecuentes en quien cuida a un familiar: no llegar a todo, enfadarse, desear que acabe, pensar en una residencia o en tomarse tiempo para uno. Por qué aparece y cómo aliviarla.
+- [El duelo mientras la persona vive: duelo anticipado y pérdida ambigua](https://tutelia.app/articulos/duelo-anticipado.html): Cuando cuidas a alguien con alzhéimer, ELA u otra enfermedad que avanza, puedes sentir duelo aunque la persona siga viva. Qué es el duelo anticipado y la pérdida ambigua, cómo se nota y qué ayuda.
+- [El poder de un «gracias»: reconocer a quien cuida](https://tutelia.app/articulos/el-poder-de-un-gracias.html): Por qué dar las gracias a quien cuida a un familiar cambia el ambiente, ayuda a repartir y evita que todo recaiga en una sola persona. Ideas sencillas para hacerlo.
+- [¿Existe el estatuto del cuidador informal en España? Lo que reconoce la ley desde 2026](https://tutelia.app/articulos/estatuto-cuidador-informal.html): En España no hay un estatuto del cuidador informal como ley aparte, pero desde el 23 de octubre de 2026 la Ley de Dependencia reconoce derechos a quien cuida: información, formación, conciliación, respiro y Seguridad Social.
+- [Lo que no se ve: cuántas horas dedicas a cuidar y por qué apuntarlas](https://tutelia.app/articulos/horas-de-cuidado.html): Las horas de cuidado de un familiar no se ven ni se cuentan. Por qué conviene apuntarlas: repartir mejor, pedir permisos en el trabajo, justificar ante un trámite y cuidarte tú.
+- [Cómo llevar la medicación de otra persona sin despistes](https://tutelia.app/articulos/medicacion-sin-despistes.html): Consejos prácticos para organizar la medicación de un familiar mayor o enfermo cuando la dan varias personas: lista actualizada, pastilleros, apuntar cada toma, reponer a tiempo y vigilar las caducidades.
+- [Organizarse con los hijos: turnos, vacunas, médico y extraescolares](https://tutelia.app/articulos/organizarse-con-los-hijos.html): Ideas prácticas para que madres, padres, abuelos y quien ayuda se organicen con los niños: quién recoge cada día, el pediatra, las vacunas, las extraescolares y los gastos, también entre padres separados.
+- [Cómo te puede ayudar la psicología si cuidas, y a quien cuidas](https://tutelia.app/articulos/psicologia-para-cuidar.html): Qué puede hacer la psicología por la persona cuidadora (sobrecarga, culpa, duelo, ansiedad, decisiones difíciles) y por la persona cuidada (diagnóstico, depresión, estimulación cognitiva, psicooncología), cuándo pedirla y dónde encontrarla gratis o con garantías.
+- [Residencia temporal para el descanso del cuidador: cómo pedir una estancia de respiro](https://tutelia.app/articulos/residencia-temporal-respiro.html): Cómo pedir una estancia temporal en residencia para que descanse quien cuida: qué es, cuántos días, cuánto cuesta, otras formas de respiro y dónde se pide en cada comunidad.
+- [Al salir del hospital: qué preparar los primeros días en casa](https://tutelia.app/articulos/salir-del-hospital.html): Lista práctica para cuando dan el alta a un familiar: qué preguntar antes de salir del hospital, cómo preparar la casa, organizar la medicación nueva y repartir los primeros días entre la familia.
+- [Cómo organizar los turnos para cuidar a un familiar entre varias personas](https://tutelia.app/articulos/turnos-cuidar-familiar.html): Guía práctica para repartir el cuidado de un familiar mayor o enfermo entre hermanos, familia y amistades: qué hay que cubrir, cómo hacer un calendario justo y cómo evitar que todo recaiga en una sola persona.
+- [Cómo preparar la visita de valoración de la dependencia](https://tutelia.app/articulos/visita-valoracion-dependencia.html): Qué mira la persona que valora la dependencia en casa, qué papeles tener a mano, cómo contar un día normal sin quitar importancia a nada y qué hacer después de la visita.
+
+## Otros idiomas
+
+- [Català](https://tutelia.app/ca/), [Valencià](https://tutelia.app/va/), [Galego](https://tutelia.app/gl/) y [Euskara](https://tutelia.app/eu/): la portada, las guías y los consejos traducidos.
+
+## Optional
+
+- [Política de privacidad](https://tutelia.app/privacidad.html)
+- [Declaración de accesibilidad](https://tutelia.app/accesibilidad.html)
+- [Contacto](mailto:hola@tutelia.app)
